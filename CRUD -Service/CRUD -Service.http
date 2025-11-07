@@ -1,0 +1,6 @@
+@CRUD__Service_HostAddress = http://localhost:5074
+
+GET {{CRUD__Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
